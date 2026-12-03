@@ -22,7 +22,7 @@ urlpatterns = [
         "v1/nieuwe-ingezetenen", views.NewResidentsListAPIView.as_view(), name="new-residents-list"
     ),
     path(
-        "v1/jeugd-van-tegenwoordig",
+        "v1/nieuwe-ingezetenen-tot-27-jaar",
         views.NewYoungResidentsListAPIView.as_view(),
         name="new-young-residents-list",
     ),
