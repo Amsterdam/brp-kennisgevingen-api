@@ -15,14 +15,14 @@ dependencies = [
     "python-dateutil==4.0.0",
     "requests==2.34.2",
     "whitenoise==6.12.0",
-    "jwcrypto==1.6.1",
+    "jwcrypto==1.6.3",
     "uwsgi==2.0.31",
     "oauthlib == 4.0.1",
 
     # Monitoring
     "azure-monitor-ingestion==1.1.0",
     "azure-monitor-opentelemetry==1.8.12",
-    "azure-identity==1.27.0",
+    "azure-identity==1.27.1",
     "opentelemetry-api==1.45.2",
     "uwsgitop==0.12",
     "uwsgi-readiness-check==0.2.0",
@@ -44,7 +44,7 @@ dev = [
 
     # Linting
     "pre-commit==4.7.0",
-    "ruff==0.17.4",
+    "ruff==0.17.6",
 
     # Debugging
     "django-debug-toolbar==8.0.0",
