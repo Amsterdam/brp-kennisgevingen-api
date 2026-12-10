@@ -129,7 +129,7 @@ else:
     DATABASES = {
         "default": env.db_url(
             "DATABASE_URL",
-            default="postgres://dataservices:insecure@localhost:5416/brp_kennisgevingen",
+            default="postgres://dataservices:insecure@localhost:5430/brp_kennisgevingen",
             engine="django.db.backends.postgresql",
         ),
     }

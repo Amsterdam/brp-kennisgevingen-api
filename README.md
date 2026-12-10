@@ -22,7 +22,7 @@ Run docker compose:
 docker compose up
 ```
 
-Navigate to `localhost:8096`.
+Navigate to `localhost:8030`. PostgreSQL is available on host port `5430`.
 
 ## Using Local Python
 
@@ -124,6 +124,6 @@ And use this token in your API calls:
 
 ```shell
 curl --request GET \
-  --url http://localhost:8096/kennisgevingen/v1/volgindicaties \
+  --url http://localhost:8030/kennisgevingen/v1/volgindicaties \
   --header 'Authorization: Bearer ${token}'
 ```
