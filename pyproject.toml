@@ -3,7 +3,7 @@ name = "brp-kennisgevingen-api"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
-    "Django==5.2.18",
+    "Django==5.2.20",
     "django-environ==0.14.0",
     "django-cors-headers==4.9.0",
     "django-healthchecks==1.6.0",
